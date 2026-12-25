@@ -1,0 +1,263 @@
+@import "tailwindcss" source("./");
+@import "./base.css";
+body {
+  line-height: 1.45;
+}
+h1,
+h2 {
+  font-weight: 700;
+}
+.bar {
+  gap: 16px;
+}
+form {
+  max-width: 470px;
+}
+.tools select,
+.star,
+.more,
+.briefing button {
+  padding: 8px;
+  border: 1px solid #ffffff24;
+  border-radius: 12px;
+  background: #20243a;
+  color: #dedcff;
+  font-size: 14px;
+  cursor: pointer;
+}
+.bar .brand svg {
+  width: 35px;
+  height: 35px;
+}
+.star {
+  background: #15173399;
+  color: #ffe0a2;
+}
+.backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+.backdrop svg {
+  z-index: 0;
+}
+#now:after {
+  z-index: -1;
+}
+.storm:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(125deg, transparent 30%, #d5dbff99);
+  opacity: 0;
+  animation: storm 9s ease-in-out infinite;
+}
+@keyframes storm {
+  0%,
+  54%,
+  72%,
+  100% {
+    opacity: 0;
+  }
+  60% {
+    opacity: 0.65;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .storm:after {
+    animation: none;
+  }
+}
+.hour b {
+  margin-bottom: 0;
+}
+.hour {
+  gap: 5px;
+}
+.chartfoot button {
+  display: inline-flex;
+}
+.viewtabs {
+  display: flex;
+  gap: 6px;
+  padding: 5px;
+  border: 1px solid var(--edge);
+  border-radius: 16px;
+  background: #131626;
+}
+.viewtabs button,
+.briefing button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+.viewtabs button {
+  flex: 1;
+  color: #bfc6dd;
+  padding: 9px 4px;
+}
+.viewtabs button[aria-pressed="true"],
+.briefing button[aria-pressed="true"] {
+  background: #34315a;
+  color: #dcd8ff;
+}
+.week summary {
+  min-height: 87px;
+}
+.week summary small {
+  margin-top: 5px;
+}
+.more {
+  padding: 6px 10px;
+  color: var(--accent);
+}
+.compare {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 36px 58px 92px;
+  align-items: center;
+  text-align: left;
+  border-bottom: 1px solid var(--edge);
+  border-radius: 0;
+  padding: 12px 0;
+}
+.compare img {
+  width: 30px;
+}
+.compare b {
+  text-align: center;
+  font-size: 17px;
+}
+.compare small {
+  text-align: right;
+}
+.radar input {
+  accent-color: var(--accent);
+}
+.radar .leaflet-container {
+  background: #242a3f;
+}
+.radar .leaflet-control-attribution {
+  font-size: 10px;
+}
+.briefing {
+  background: linear-gradient(115deg, #21213d, #171a29);
+}
+.briefing p {
+  color: #d9d9ff;
+  margin-top: 14px;
+  line-height: 1.75;
+}
+.briefing .head {
+  flex-wrap: wrap;
+}
+#notice:empty {
+  display: none;
+}
+summary div:first-child {
+  font-size: 14px;
+}
+.tools select {
+  max-width: 84px;
+}
+#results {
+  max-height: 45vh;
+  overflow: auto;
+}
+@media (max-width: 940px) {
+  .bar {
+    flex-wrap: wrap;
+    padding: 13px 0;
+  }
+  form {
+    order: 3;
+    min-width: 100%;
+  }
+}
+@media (max-width: 840px) {
+  .week summary {
+    min-height: 69px;
+  }
+}
+@media (max-width: 560px) {
+  .brand {
+    font-size: 19px;
+  }
+  .bar {
+    gap: 10px;
+  }
+  .bar .brand svg {
+    width: 27px;
+  }
+  .tools > button {
+    padding: 6px;
+  }
+  .tools select {
+    padding: 6px;
+    max-width: 65px;
+    font-size: 12px;
+  }
+  .viewtabs button {
+    font-size: 13px;
+    gap: 5px;
+  }
+  .week h2 {
+    font-size: 18px;
+  }
+  .compare {
+    grid-template-columns: 1fr 26px 45px 77px;
+  }
+  .hourly .head {
+    gap: 10px;
+  }
+  .metric {
+    overflow-wrap: anywhere;
+  }
+  .briefing button {
+    font-size: 13px;
+  }
+  #now p {
+    max-width: 75%;
+  }
+}
+@media (max-width: 375px) {
+  .bar .brand svg {
+    display: none;
+  }
+  .bar {
+    gap: 5px;
+  }
+  .tools {
+    gap: 3px;
+  }
+  .tools .switch button {
+    padding: 5px 6px;
+  }
+  .tools select {
+    max-width: 57px;
+  }
+  .viewtabs button svg {
+    display: none;
+  }
+  .hourly .head {
+    align-items: stretch;
+  }
+  .week summary {
+    gap: 6px;
+  }
+  .brand {
+    font-size: 16px;
+  }
+}
+
+.temp sup {
+  position: static;
+  line-height: 1.1;
+  margin-top: 12px;
+}
+.briefing button:hover,
+.more:hover,
+.star:hover {
+  background: #3c3b60;
+}

@@ -1,40 +1,24 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0c0e18">
-<meta name="description" content="Explore local weather, hourly trends, a seven-day forecast, air quality and daylight for cities worldwide. A weather dashboard by Maniya Manav.">
-<title>Skyline Weather • Maniya Manav</title>
-<link rel="icon" href="icons/partly-cloudy.svg">
-<link rel="stylesheet" href="index.css?v=sky1">
-<script defer src="index.js?v=sky1"></script>
-</head>
-<body>
-<header><div class="wrap bar">
-<a href="https://manavmaniya.github.io/maniyamanav/" class="brand" title="Back to Maniya Manav’s portfolio"><svg viewBox="0 0 42 42" width="38" height="38" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M3 25a15 15 0 0 1 30 0M18 3v2M3 9l2 2M33 9l-2 2" stroke="#ffcf87"/><path d="M4 25h34M9 31h23M16 37h10"/></svg>Skyline</a>
-<form id="weather-form" role="search">
-<svg class="glass" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
-<input id="search" type="search" placeholder="Search city or town" autocomplete="off" aria-label="Search by city or town" maxlength="90" required>
-<button type="submit">Search</button><div id="results" hidden></div>
-</form>
-<div class="tools"><button id="locate" aria-label="Use my location" title="Use my location"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3"/></svg></button><button id="refresh" title="Refresh weather" aria-label="Refresh weather"><svg viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-1 7M20 4v6h-6"/></svg></button><div class="switch" id="units"><button aria-pressed="true">°C</button><button aria-pressed="false">°F</button></div></div>
-</div></header>
-<main class="wrap">
-<nav id="cities" aria-label="Quick city selection"></nav>
-<div id="notice" role="status">Loading weather…</div>
-<div id="dashboard" hidden>
-<div class="layout">
-<div class="left">
-<section id="now" aria-label="Current weather"></section>
-<section class="panel hourly"><div class="head"><h2>Next 24 hours</h2><div class="switch" id="tabs"><button aria-pressed="true">Temp</button><button aria-pressed="false">Rain</button><button aria-pressed="false">Wind</button></div></div>
-<div id="chart" tabindex="0" aria-label="Hourly chart, scroll horizontally for later hours"></div>
-<div class="head chartfoot"><span id="summary"></span><div><button id="prev" aria-label="Earlier hours">←</button><button id="next" aria-label="Later hours">→</button></div></div></section>
-</div>
-<section class="panel week"><h2>7-day forecast</h2><p>Choose a day for details</p><div id="days"></div></section>
-</div>
-<h2 class="sectiontitle">Today in detail</h2>
-<div class="layout lower"><div id="metrics"></div><div class="side"><section class="panel" id="air"></section><section class="panel" id="sun"></section></div></div>
-</div>
-<footer><a href="https://manavmaniya.github.io/maniyamanav/">← Maniya Manav · Portfolio</a><span>Forecasts by <a href="https://open-meteo.com/">Open-Meteo</a> · Air quality by <a href="https://open-meteo.com/en/docs/air-quality-api">CAMS / Open-Meteo</a> · Cities by GeoNames</span></footer>
-</main></body></html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0c0e18" />
+    <meta
+      name="description"
+      content="Skyline Weather by Maniya Manav. Compare cities, check radar, local air quality and hourly trends, and plan the next 14 days in English, Hindi or Gujarati."
+    />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icons/partly-cloudy.svg" />
+    <link rel="apple-touch-icon" href="./app-192.png" />
+    <title>Skyline Weather • Maniya Manav</title>
+    <script type="module" crossorigin src="./sky-assets/index-63pOZIxK.js"></script>
+    <link rel="modulepreload" crossorigin href="./sky-assets/react-CgAsef98.js">
+    <link rel="modulepreload" crossorigin href="./sky-assets/charts-ZrluNxgE.js">
+    <link rel="modulepreload" crossorigin href="./sky-assets/motion-N3tEHH1a.js">
+    <link rel="stylesheet" crossorigin href="./sky-assets/index-CjRy9e50.css">
+  </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>
